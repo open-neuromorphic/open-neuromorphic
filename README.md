@@ -106,6 +106,18 @@ The documentation of SpikingJelly is written in both English and Chinese: https:
 </td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/Krishnav1/neurocuda"><img src="images/NEUROCUDA.png" alt="NeuroCUDA" width="1000px"/></a>
+
+![GitHub Repo stars](https://img.shields.io/github/stars/Krishnav1/neurocuda?style=social)
+![PyPI](https://img.shields.io/pypi/v/neurocuda?color=blue)</td>
+<td>
+
+[NeuroCUDA](https://github.com/Krishnav1/neurocuda) is an open-source, pip-installable compiler that converts trained PyTorch models to spiking neural networks and deploys them across GPU, CPU, Loihi 2 simulator, and FPGA. Features CS-QCFS conversion, BPTT fine-tuning, NIR export, NeuroBench reporting, ROS2 package, and a pre-converted model hub on HuggingFace. `pip install neurocuda`.
+
+</td>
+</tr>
+
 </table>
 
 
