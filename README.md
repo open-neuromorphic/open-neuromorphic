@@ -17,6 +17,9 @@ We welcome contributions of all kinds. To learn how you can participate, visit o
 
 Open-source software to train spiking neural networks for ML tasks.
 
+**[Universal Neuromorphic Compiler (UNC)](https://github.com/vanshikarupeja-stack/universal-neuromorphic-compiler)**
+A lightweight, hardware-agnostic compilation engine that maps standard PyTorch Spiking Neural Network (SNN) models directly to the Neuromorphic Intermediate Representation (NIR) format. It includes a zero-install, browser-based Colab simulator for immediate analog physics visualization.
+
 
 <table>
 
