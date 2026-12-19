@@ -17,8 +17,6 @@ We welcome contributions of all kinds. To learn how you can participate, visit o
 
 Open-source software to train spiking neural networks for ML tasks.
 
-**[Universal Neuromorphic Compiler (UNC)](https://github.com/vanshikarupeja-stack/universal-neuromorphic-compiler)**
-A lightweight, hardware-agnostic compilation engine that maps standard PyTorch Spiking Neural Network (SNN) models directly to the Neuromorphic Intermediate Representation (NIR) format. It includes a zero-install, browser-based Colab simulator for immediate analog physics visualization.
 
 
 <table>
@@ -107,6 +105,18 @@ The documentation of SpikingJelly is written in both English and Chinese: https:
 [Sinabs](https://open-neuromorphic.org/neuromorphic-computing/software/snn-frameworks/sinabs/) is a deep learning library based on PyTorch for spiking neural networks, with a focus on simplicity, fast training and extendability. Sinabs works well for Vision models because of its support for weight transfer.
 
 </td>
+</tr>
+
+<tr>
+  <td>
+    <a href="https://github.com/vanshikarupeja-stack/universal-neuromorphic-compiler"><strong>UNC</strong></a><br/>
+    <a href="https://github.com/vanshikarupeja-stack/universal-neuromorphic-compiler">
+      <img src="https://img.shields.io/github/stars/vanshikarupeja-stack/universal-neuromorphic-compiler?style=social" alt="GitHub Repo stars"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://github.com/vanshikarupeja-stack/universal-neuromorphic-compiler">Universal Neuromorphic Compiler (UNC)</a> is a hardware-agnostic <code>torch.fx</code> compiler that lowers standard trained PyTorch models (MLPs, CNNs, and ResNets) directly into <a href="https://neuroir.org">Neuromorphic Intermediate Representation (NIR)</a> with BatchNorm folding, residual branch scale harmonization, quantization, and SynOp energy profiling.
+  </td>
 </tr>
 
 </table>
